@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title> Landing page JS </title>
+</head>
+<body class="bg-aquamarine text-darkviole">
+    <header>
+       <nav>
+       <a href="#accueil"> Accueil </a>
+       <a href="#recherche"> Recherche </a>
+       <a href="#article"> Article </a>
+       <a href ="#àpropos"> A Propos </a>
+       <a href="#parametre"> Paramètre </a>
+       <a href="#inscription"> Inscription </a>
+       </nav> 
+    </header> 
+    <div class="bg-blue text-indigo-900 font-bold">
+        <h1 class="mb-2  italic px-4 py-4"> Premier formulaire JavaSript </h1><br>
+         <h2 class="mt-3 italic px-4 py-4b"> Bienvenue </h2><br> 
+    </div>
+    <section>
+         <bouton class="text-white-600 px-4 py-4mt-5 border border-solid rounded-md bg-sky-500 transition hover:bg-red-600"> Inscription </bouton><br>
+        <p class="text-red-500 mb-5 px-4 py-4"> Inscrivez-vous pour continuer</p><br>
+    </section>
+    <div>
+        <form >
+             <p> formulaire d'inscription </p><br>
+             <label for="lname" class=" px-4 py-4"> Last name: </label><br>
+             <input type="text" id="lname" name="lname" placeholder="Last name"  required class="px-4 py-4 border border-solid rounded-mdh-7  p-2 mt-2 mb-2 font-semibold w-25 md:w-32 lg:w-48"><br>
+             <label for="fname"> First name: </label><br>
+             <input type="text" id="fname" name="fname" placeholder="First name" required class="px-4 py-4 border border-solid rounded-mdh-7 p-2 mt-2 mb-2 font-semibold w-16 md:w-32 lg:w-48"><br>
+             <label for="phone"> Enter your phone number: </label><br>
+             <input type="tel" id="phone" name="phone" placeholder="Phone number" required class="px-4 py-4 border border-solid rounded-mdh-7 p-2 mt-2 mb-2 font-semibold w-16 md:w-32 lg:w-48"><br>
+             <label for="adresse"> Adresse: </label><br>
+             <input type="text" id="adresse" name="adresse" placeholder="Adresse"  required class="px-4 py-4 border border-solid rounded-mdh-7 p-2 mt-2 mb-2 font-semibold w-16 md:w-32 lg:w-48"><br>
+             <label for="email"> Enter your email:</label><br>
+             <input type="email" name="email" placeholder="Email" required class="px-4 py-4 border border-solid rounded-mdh-7 p-2 mt-2 mb-2 font-semibold w-16 md:w-32 lg:w-48"><br>
+             <input type="submit" value="Submit" class="w-50 bg-blue-600 text-white p-2 rounded">
+            </form>
+</div>
+<script src="sript.js"> </script>
+<footer>
+    <p> Copyright @2026 Meredith Biles - Toute Reproduction Interdite </p>
+</footer>
+</body>
+</html>
